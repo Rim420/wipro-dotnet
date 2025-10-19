@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Introduction to DotNet and C# fundamentals/1.0.0": {
+        "runtime": {
+          "Introduction to DotNet and C# fundamentals.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Introduction to DotNet and C# fundamentals/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,42 @@
+//Write a simple program that accepts to nusher man and munz. Assign numi to nun2 in two scenarios 1) Assign numi to num2 by pre-incromonting numi and observe the output 7) Assign nam to num? by post-incrementing numl and observe the output 3) Swap both values 
+using System;
+
+class OperatorsAssignment
+{
+    static void Main(string[] args)
+    {
+        // 1) Assign num1 to num2 by pre-incrementing num1
+        Console.WriteLine("--- Pre-increment Example ---");
+        int num1_pre = 5;
+        int num2_pre = 0;
+        Console.WriteLine($"Before pre-increment: num1 = {num1_pre}, num2 = {num2_pre}");
+
+        num2_pre = ++num1_pre;
+
+        Console.WriteLine($"After pre-increment: num1 = {num1_pre}, num2 = {num2_pre}");
+        Console.WriteLine();
+        
+        // 2) Assign num1 to num2 by post-incrementing num1
+        Console.WriteLine("--- Post-increment Example ---");
+        int num1_post = 5;
+        int num2_post = 0;
+        Console.WriteLine($"Before post-increment: num1 = {num1_post}, num2 = {num2_post}");
+
+        num2_post = num1_post++;
+
+        Console.WriteLine($"After post-increment: num1 = {num1_post}, num2 = {num2_post}");
+        Console.WriteLine();
+
+        // 3) Swap both values
+        Console.WriteLine("--- Swapping Values Example ---");
+        int num_a = 10;
+        int num_b = 20;
+        Console.WriteLine($"Before swapping: num_a = {num_a}, num_b = {num_b}");
+
+        int temp = num_a;
+        num_a = num_b;
+        num_b = temp;
+
+        Console.WriteLine($"After swapping: num_a = {num_a}, num_b = {num_b}");
+    }
+}

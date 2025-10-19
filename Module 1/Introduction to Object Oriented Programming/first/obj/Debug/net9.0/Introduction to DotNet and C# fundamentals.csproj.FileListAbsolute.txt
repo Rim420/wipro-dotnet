@@ -1,0 +1,14 @@
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\bin\Debug\net9.0\Introduction to DotNet and C# fundamentals.exe
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\bin\Debug\net9.0\Introduction to DotNet and C# fundamentals.deps.json
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\bin\Debug\net9.0\Introduction to DotNet and C# fundamentals.runtimeconfig.json
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\bin\Debug\net9.0\Introduction to DotNet and C# fundamentals.dll
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\bin\Debug\net9.0\Introduction to DotNet and C# fundamentals.pdb
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\Introduction to DotNet and C# fundamentals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\Introduction to DotNet and C# fundamentals.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\Introduction to DotNet and C# fundamentals.AssemblyInfo.cs
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\Introduction to DotNet and C# fundamentals.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\Introduction to DotNet and C# fundamentals.dll
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\refint\Introduction to DotNet and C# fundamentals.dll
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\Introduction to DotNet and C# fundamentals.pdb
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\Introduction to DotNet and C# fundamentals.genruntimeconfig.cache
+C:\Users\Hp\Desktop\wipro dotnet\Module 1\Introduction to DotNet and C# fundamentals\obj\Debug\net9.0\ref\Introduction to DotNet and C# fundamentals.dll
